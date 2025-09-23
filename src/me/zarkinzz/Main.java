@@ -1,17 +1,17 @@
 package zarkinzz;
 
-import zarkinzz.gui.GuiApp;
-import zarkinzz.logistics.LogisticsApp;
+import zarkinzz.accessories.AccessoryApp; // Import GuiApp to handle the graphical interface (GUI)
+import zarkinzz.logistics.LogisticsApp; // Import LogisticsApp to manage logistics tasks
 
 public class Main {
 
     public static void main(String[] args) {
 
-        GuiApp guiApp = new GuiApp();
-        guiApp.start();
+        AccessoryApp accessoryApp = new AccessoryApp(); // Create a GuiApp object (for the graphical interface)
+        accessoryApp.start();
 
-        LogisticsApp logisticsApp = new LogisticsApp();
-        logisticsApp.start();
+        LogisticsApp logisticsApp = new LogisticsApp(); // Create a LogisticsApp object (for logistics tasks)
+        logisticsApp.start(); // Run the logistics application
 
     }
 

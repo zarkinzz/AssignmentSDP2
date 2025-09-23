@@ -1,21 +1,19 @@
 package zarkinzz.logistics;
 
 import zarkinzz.Application;
-import zarkinzz.logistics.factories.Logistics;
 import zarkinzz.logistics.factories.RoadLogistics;
-import zarkinzz.logistics.factories.SeaLogistics;
+import zarkinzz.logistics.factories.interfaces.LogisticsFactory;
 
 public class LogisticsApp implements Application {
 
     @Override
     public void start() {
-        Logistics logistics;
+        LogisticsFactory logistics;
 
+        // Create an instance of RoadLogistics (for land delivery) and plan the delivery
         logistics = new RoadLogistics();
-        logistics.planDelivery(); // Delivering by land in a truck.
+        logistics.createTransport(); // Delivering by land in a truck.
 
-        logistics = new SeaLogistics();
-        logistics.planDelivery(); // Delivering by sea in a ship.
     }
 
 }
